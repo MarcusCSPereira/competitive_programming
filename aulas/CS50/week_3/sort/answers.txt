@@ -1,0 +1,11 @@
+sort1 uses: Bubble sort
+
+How do you know?: On an already sorted list sort1 is the fastest of the three (sorted50000.txt finishes almost instantly), and only bubble sort does that: a pass that makes no swap ends the sort, so a sorted list costs a single pass, Omega(n). On reversed and random lists it becomes the slowest, and going from 10000 to 50000 numbers (5x more) makes it about 25x slower, the O(n^2) of comparing and swapping neighbours over and over.
+
+sort2 uses: Merge sort
+
+How do you know?: It is the fastest on every kind of input, sorted, reversed or random, and its time barely grows from 5000 to 50000 numbers. That matches merge sort's Theta(n log n): it always splits the list in halves and merges them back the same way, whatever the initial order.
+
+sort3 uses: Selection sort
+
+How do you know?: For the same size, its time is about the same on sorted, reversed and random lists, and it grows about 25x from 10000 to 50000 numbers. Selection sort always scans the whole unsorted part to find the smallest value, even when the list is already sorted, so it is Theta(n^2) in every case; unlike sort1, it gets no shortcut on a sorted list.

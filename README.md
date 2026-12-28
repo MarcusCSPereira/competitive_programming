@@ -1,6 +1,6 @@
 # Competitive Programming Notebook
 
-Caderno pessoal de programação competitiva em C++. As soluções ficam agrupadas por rating do Codeforces, contest, ICPC, aula e avaliação.
+Caderno pessoal de programação competitiva em C++, com LeetCode em C++ e Python. As soluções ficam agrupadas por plataforma (Codeforces, LeetCode e ICPC) e por aula.
 
 Perfil de competição: [ICPC ID B9GB7UBU9KIC](https://icpc.global/ICPCID/B9GB7UBU9KIC). Participação na fase sub-regional de 2026.
 
@@ -11,15 +11,18 @@ Perfil de competição: [ICPC ID B9GB7UBU9KIC](https://icpc.global/ICPCID/B9GB7U
 ## Estrutura
 
 
-| Pasta                                        | Conteúdo                                                         |
-| -------------------------------------------- | ---------------------------------------------------------------- |
-| `rating_800/`, `rating_900/`, `rating_1000/` | Problemas do Codeforces, um arquivo por questão                  |
-| `contest/`                                   | Contests de diferentes Divs                                      |
-| `streak-keeper/`                             | Problemas resolvidos para manter a streak                        |
-| `ICPC/`                                      | Problemas de ICPC                                                |
-| `aulas/`                                     | Exercícios de aula (STL, greedy, grafos, DP, teoria dos números) |
-| `aulas/avaliacoes/`                                | Listas, warmups e provas                                         |
-| `template.cpp`                               | Ponto de partida de I/O e macros                                 |
+| Pasta                                       | Conteúdo                                                                          |
+| ------------------------------------------- | --------------------------------------------------------------------------------- |
+| `codeforces/rating_*/`                      | Problemas do Codeforces, um arquivo por questão, separados por rating             |
+| `codeforces/contest/`                       | Contests de diferentes Divs                                                       |
+| `codeforces/streak-keeper/`                 | Problemas resolvidos para manter a streak                                         |
+| `leet_code/`                                | Problemas do LeetCode por dificuldade, em C++ e Python                            |
+| `ICPC/`                                     | Problemas de ICPC                                                                 |
+| `aulas/programacao_competitiva/`            | Exercícios de aula (STL, greedy, grafos, DP, teoria dos números)                  |
+| `aulas/programacao_competitiva/avaliacoes/` | Listas, warmups e provas                                                          |
+| `aulas/CS50/`                               | Exercícios do curso CS50, de Harvard, separados da programação competitiva        |
+| `cards-estudo/`                             | Cards de estudo para o Anki                                                       |
+| `template.cpp`                              | Ponto de partida de I/O e macros                                                  |
 
 
 O nome de cada solução segue `nome_do_problema-id.cpp` quando o id da questão existe.

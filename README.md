@@ -1,6 +1,6 @@
 # Competitive Programming Notebook
 
-Caderno pessoal de programação competitiva em C++, com LeetCode em C++ e Python. As soluções ficam agrupadas por plataforma (Codeforces, LeetCode e ICPC) e por aula.
+Caderno pessoal de programação competitiva em C++, com o LeetCode em Python. As soluções ficam agrupadas por plataforma (Codeforces, LeetCode e ICPC) e por aula.
 
 Perfil de competição: [ICPC ID B9GB7UBU9KIC](https://icpc.global/ICPCID/B9GB7UBU9KIC). Participação na fase sub-regional de 2026.
 
@@ -16,7 +16,7 @@ Perfil de competição: [ICPC ID B9GB7UBU9KIC](https://icpc.global/ICPCID/B9GB7U
 | `codeforces/rating_*/`                      | Problemas do Codeforces, um arquivo por questão, separados por rating             |
 | `codeforces/contest/`                       | Contests de diferentes Divs                                                       |
 | `codeforces/streak-keeper/`                 | Problemas resolvidos para manter a streak                                         |
-| `leet_code/`                                | Problemas do LeetCode por dificuldade, em C++ e Python                            |
+| `leet_code/`                                | Problemas do LeetCode por dificuldade, em Python                                  |
 | `ICPC/`                                     | Problemas de ICPC                                                                 |
 | `aulas/programacao_competitiva/`            | Exercícios de aula (STL, greedy, grafos, DP, teoria dos números)                  |
 | `aulas/programacao_competitiva/avaliacoes/` | Listas, warmups e provas                                                          |
@@ -59,7 +59,7 @@ int main(){
 
 ## Ambiente
 
-- **Linguagem:** C++17
+- **Linguagem:** C++17 (Python no LeetCode)
 - **Compilador:** `g++` (GCC)
 
 Checagem local, com avisos:
